@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
-      - run: gcc -Wall -Werror -o mpu6050_i2c/test_runner mpu6050_i2c/test/test_sensor_math.c main/sensor_math.c -lm
+      - run: gcc -Wall -Werror -o mpu6050_i2c/test_runner mpu6050_i2c/test/test_sensor_math.c mpu6050_i2c/main/sensor_math.c -lm
       - run: ./mpu6050_i2c/test_runner
-      - run: gcc -Wall -Werror -o bmp280_spi/test_runner bmp280_spi/tests/tests.c main/sensor_math.c -lm
+      - run: gcc -Wall -Werror -o bmp280_spi/test_runner bmp280_spi/tests/test.c bmp280_spi/main/sensor_math.c -lm
       - run: ./bmp280_spi/test_runner
