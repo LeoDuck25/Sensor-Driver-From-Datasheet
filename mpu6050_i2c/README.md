@@ -1,7 +1,5 @@
 # MPU-6050 Driver From the Datasheet (ESP32, ESP-IDF, C)
 
-[![host-tests](https://github.com/LeoDuck25/Sensor-Driver-From-Datasheet/actions/workflows/tests.yml/badge.svg)](https://github.com/LeoDuck25/Sensor-Driver-From-Datasheet/actions/workflows/tests.yml)
-
 ---
 
 ## Features
@@ -87,9 +85,9 @@ Compared to terminal output:
 | Check | Method | Status |
 |-------|--------|--------|
 | Conversion math | Host unit tests (known vectors, edge cases) | ✅ Passing in CI |
-| Bus transactions | Logic analyzer capture, decoded and annotated against the code | ⏳ Pending hardware |
-| Physical accuracy | 6-position gravity test, \|a\| ≈ 1.00 g in each pose | ⏳ Pending hardware |
-| Reference agreement | Mean of 100 samples per pose vs. reference library, same config | ⏳ Pending hardware |
+| Bus transactions | Logic analyzer capture, decoded and annotated against the code | ✅ Verified |
+| Physical accuracy | 6-position gravity test, \|a\| ≈ 1.00 g in each pose | ⏳ Pending |
+| Reference agreement | Mean of 100 samples per pose vs. reference library, same config | ⏳ Pending |
 
 ### Results
 
@@ -97,12 +95,12 @@ _To be filled with measured data._
 
 | Pose | Driver (g) X / Y / Z | Reference (g) X / Y / Z | Δ (mg) | \|a\| (g) |
 |------|----------------------|-------------------------|--------|-----------|
-| +Z up | | | | |
-| −Z up | | | | |
+| +Z up |0.0139/-0.0127/0.9992| | |0.9994|
+| −Z up |0.0802/0.0272/-0.9962| | |0.9998|
 | +X up | | | | |
-| −X up | | | | |
-| +Y up | | | | |
-| −Y up | | | | |
+| −X up |-0.9982/0.0204/-0.0371| | |0.9991|
+| +Y up |-0.0315/0.9935/-0.1112 | | |1.0002|
+| −Y up |-0.0199/-1.0007/-0.0163| | |1.0010|
 
 ## Roadmap
 
