@@ -92,20 +92,14 @@ Readings during sensor data burst read:
 
 ## Roadmap
 
-    [x] SPI bus + device init, ID check
-
-    [x] Calibration & measurement burst reads + 20-bit decoding
-
-    [x] Compensation math + host unit tests + CI
-
-    [x] Annotated logic analyzer capture
-
-    [x] Reference-library comparison (100-sample average)
-
-    [ ] Structured error handling (retry calibration load, fault state instead of abort)
+- [x] SPI bus + device init, ID check
+- [x] Calibration & measurement burst reads + 20-bit decoding
+- [x] Compensation math + host unit tests + CI
+- [x] Annotated logic analyzer capture
+- [x] Reference-library comparison (100-sample average)
+- [ ] Structured error handling (retry calibration load, fault state instead of abort)
 
 ## References
 
-    Bosch Sensortec BMP280 Datasheet
-
-    ESP-IDF SPI Master Driver documentation
+- Bosch Sensortec BMP280 Datasheet
+- ESP-IDF SPI Master Driver documentation
