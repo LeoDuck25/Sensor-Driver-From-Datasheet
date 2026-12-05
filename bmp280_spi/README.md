@@ -1,7 +1,5 @@
 # BMP280 Driver From the Datasheet (ESP32, ESP-IDF, C)
 
----
-
 ## Features
 
 - **Device bring-up:** `ID` register check (`0xD0`, expects `0x58`), normal-mode wake-up and oversampling configuration (`ctrl_meas` `0xF4` = `0x27`: 1x temp, 1x pressure, Normal mode)
@@ -73,7 +71,7 @@ Readings during address check, oversampling configuration:
 ![Oversampling Config](images/oversampling.png)
 
 Readings during cailbration data burst read:
-![Calibration](images/calibation.png)
+![Calibration](images/calibration.png)
 Readings during sensor data burst read:
 ![Burst read](images/data_read.png)
 

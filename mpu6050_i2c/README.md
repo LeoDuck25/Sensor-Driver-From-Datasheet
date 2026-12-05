@@ -1,7 +1,5 @@
 # MPU-6050 Driver From the Datasheet (ESP32, ESP-IDF, C)
 
----
-
 ## Features
 
 - **Device bring-up:** `WHO_AM_I` identity check (expects `0x68`), wake from sleep, PLL clock source, accelerometer range configuration
